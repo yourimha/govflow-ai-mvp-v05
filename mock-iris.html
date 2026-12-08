@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GovFlow Mock IRIS | 과제관리</title>
+  <style>
+    :root{font-family:Arial,"Noto Sans KR",sans-serif;color:#172033;background:#eef3f8}*{box-sizing:border-box}body{margin:0}.top{background:#164b80;color:#fff;padding:18px 28px}.top strong{font-size:22px}.top span{margin-left:18px;color:#d7e8f8}.wrap{max-width:1180px;margin:28px auto;padding:0 20px}.notice{background:#fff4d6;border:1px solid #e5c66b;padding:12px 16px;border-radius:6px;margin-bottom:18px;color:#664d03}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.card,.panel{background:#fff;border:1px solid #d9e1ea;border-radius:8px;padding:18px;box-shadow:0 1px 2px #0000000b}.label{color:#66758a;font-size:13px}.value{font-size:25px;font-weight:700;margin-top:8px}.panel{margin-top:16px}.panel h2{font-size:18px;margin:0 0 14px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:760px}th,td{padding:12px 10px;border-bottom:1px solid #e7ecf1;text-align:left;font-size:14px}th{background:#f5f8fb;color:#4d6075}.badge{display:inline-block;padding:4px 8px;border-radius:12px;font-size:12px}.ok{background:#d9f2df;color:#206337}.progress{background:#dbeafe;color:#1e4f92}.muted{color:#66758a}footer{font-size:12px;color:#6b7785;margin:22px 0}@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header class="top"><strong>IRIS</strong><span>국가연구개발사업 과제관리(모의 화면)</span></header>
+  <main class="wrap">
+    <div class="notice"><strong>모의 데이터 전용</strong> · 실제 IRIS와 무관하며 로그인·네트워크 연동을 하지 않습니다.</div>
+    <section class="panel" id="project-summary" data-source="iris" data-record-id="IRIS-DEMO-001">
+      <h2>과제 기본정보</h2>
+      <div class="grid">
+        <div><div class="label">과제번호</div><div class="value" data-field="project_id">IRIS-DEMO-001</div></div>
+        <div><div class="label">과제명</div><div class="value" data-field="project_name">AI 기반 제조공정 예측모델 실증</div></div>
+        <div><div class="label">전문기관</div><div class="value" data-field="managing_agency">가상산업기술진흥원</div></div>
+        <div><div class="label">수행상태</div><div class="value" data-field="status"><span class="badge progress">수행 중</span></div></div>
+      </div>
+      <div class="muted" data-field="period">사업기간: 2026-03-01 ~ 2027-02-28 · 최종 갱신: 2026-10-30 09:20</div>
+    </section>
+    <section class="panel" id="researchers"><h2>참여연구원</h2><div class="table-wrap"><table><thead><tr><th>이름</th><th>역할</th><th>소속</th><th>참여율</th></tr></thead><tbody>
+      <tr data-record-type="researcher"><td data-field="name">김도윤</td><td data-field="role">연구책임자</td><td data-field="organization">가상테크 연구소</td><td data-field="participation_rate">35%</td></tr>
+      <tr data-record-type="researcher"><td data-field="name">이서현</td><td data-field="role">실무연구원</td><td data-field="organization">가상테크 연구소</td><td data-field="participation_rate">60%</td></tr>
+    </tbody></table></div></section>
+    <section class="panel" id="milestones"><h2>수행 일정</h2><div class="table-wrap"><table><thead><tr><th>단계</th><th>시작일</th><th>종료일</th><th>상태</th></tr></thead><tbody>
+      <tr data-record-type="milestone"><td data-field="milestone">데이터 수집·정제</td><td data-field="start_date">2026-03-01</td><td data-field="end_date">2026-06-30</td><td data-field="status"><span class="badge ok">완료</span></td></tr>
+      <tr data-record-type="milestone"><td data-field="milestone">현장 실증</td><td data-field="start_date">2026-07-01</td><td data-field="end_date">2026-12-31</td><td data-field="status"><span class="badge progress">진행 중</span></td></tr>
+    </tbody></table></div></section>
+    <footer>MOCK SOURCE: IRIS · synthetic record · GovFlow 수집기 개발용</footer>
+  </main>
+</body>
+</html>

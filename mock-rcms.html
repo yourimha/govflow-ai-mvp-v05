@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GovFlow Mock RCMS | 사업비 집행</title>
+  <style>
+    :root{font-family:Arial,"Noto Sans KR",sans-serif;color:#20242a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}.head{background:#263238;color:#fff;padding:20px 30px}.head strong{font-size:23px}.head small{margin-left:16px;color:#c8d4d9}.wrap{max-width:1180px;margin:26px auto;padding:0 20px}.mock{background:#fff0f0;border:1px solid #e5aaaa;color:#8c2525;padding:12px 16px;border-radius:5px;margin-bottom:18px}.bar{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #ddd;padding:16px;border-radius:6px}.bar b{color:#53636b}.panel{background:#fff;border:1px solid #ddd;border-radius:6px;margin-top:16px;padding:20px}.panel h2{margin:0 0 16px;font-size:18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#f7f9fa;padding:16px;border-left:4px solid #147d92}.label{font-size:13px;color:#69777c}.num{font-size:25px;font-weight:700;margin-top:7px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:760px}th,td{border-bottom:1px solid #e5e8ea;padding:12px 10px;text-align:left;font-size:14px}th{background:#eef3f5;color:#526168}.right{text-align:right}.warn{color:#a45600;font-weight:700}.foot{font-size:12px;color:#748086;margin:22px 0}@media(max-width:700px){.stats{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="head"><strong>RCMS</strong><small>연구비통합관리시스템(모의 화면)</small></header>
+  <main class="wrap">
+    <div class="mock"><strong>모의 데이터 전용</strong> · 실제 RCMS와 무관하며 로그인·네트워크 연동을 하지 않습니다.</div>
+    <div class="bar" id="project-header" data-source="rcms" data-record-id="RCMS-DEMO-014"><b>사업코드</b><span data-field="project_id">RCMS-DEMO-014</span><b>사업명</b><span data-field="project_name">스마트 물류 안전센서 고도화</span><b>주관기관</b><span data-field="organization">가상물류기술원</span></div>
+    <section class="panel" id="budget-summary"><h2>사업비 현황</h2><div class="stats">
+      <div class="stat"><div class="label">협약 예산</div><div class="num" data-field="total_budget">₩480,000,000</div></div>
+      <div class="stat"><div class="label">현재 집행액</div><div class="num" data-field="executed_amount">₩276,500,000</div></div>
+      <div class="stat"><div class="label">잔액</div><div class="num" data-field="remaining_amount">₩203,500,000</div></div>
+    </div></section>
+    <section class="panel" id="expenses"><h2>비목별 집행 내역</h2><div class="table-wrap"><table><thead><tr><th>집행일</th><th>비목</th><th>거래 설명</th><th class="right">금액</th><th>증빙상태</th></tr></thead><tbody>
+      <tr data-record-type="expense"><td data-field="expense_date">2026-08-12</td><td data-field="category">재료비</td><td data-field="description">센서 시제품 부품 구매</td><td class="right" data-field="amount">₩84,000,000</td><td data-field="evidence_status">확인 완료</td></tr>
+      <tr data-record-type="expense"><td data-field="expense_date">2026-09-03</td><td data-field="category">외주용역비</td><td data-field="description">시험 데이터 라벨링 용역</td><td class="right" data-field="amount">₩52,500,000</td><td data-field="evidence_status">확인 완료</td></tr>
+      <tr data-record-type="expense"><td data-field="expense_date">2026-10-18</td><td data-field="category">여비</td><td data-field="description">현장 실증 출장비</td><td class="right" data-field="amount">₩12,000,000</td><td class="warn" data-field="evidence_status">추가 확인</td></tr>
+    </tbody></table></div></section>
+    <div class="foot">MOCK SOURCE: RCMS · synthetic record · GovFlow 수집기 개발용</div>
+  </main>
+</body>
+</html>
